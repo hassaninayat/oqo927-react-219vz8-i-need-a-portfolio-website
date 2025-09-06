@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #333;
+  --color-secondary: #555;
+  --color-accent: #007bff;
+  --font-family-sans: 'Helvetica Neue', sans-serif;
+}
+
+body {
+  @apply bg-white text-gray-900;
+  font-family: var(--font-family-sans);
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-800;
+}
+
+button {
+  @apply bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600;
+}
+
+.dark {
+  --color-primary: #fff;
+  --color-secondary: #aaa;
+  --color-accent: #1e90ff;
+  background-color: #111;
+  color: var(--color-primary);
+}
